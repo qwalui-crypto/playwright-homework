@@ -11,7 +11,7 @@ class LoginPage:
     def open(self,url):
         self.page.goto(url)
         self.open_button.click()
-    def login(self, username, password)
+    def login(self, username, password):
         self.username.fill(username)
         self.password.fill(password)
         self.submit_button.click()
